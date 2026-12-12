@@ -1,0 +1,9 @@
+{
+  "name": "Sankiiy Tournaments",
+  "short_name": "Sankiiy",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0B0B0D",
+  "theme_color": "#EA580C",
+  "description": "Custom tournaments and live leaderboard"
+}
